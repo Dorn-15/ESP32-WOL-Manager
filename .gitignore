@@ -1,0 +1,20 @@
+# Build artifacts
+.pio/
+
+# PlatformIO cache
+.piolibdeps/
+
+# IDE / editor files
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
